@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Custos de Pessoal — SIGRH</title>
+<title>Custos de Pessoal — GDF</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Barlow:wght@300;400;500;600&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-treemap@2.3.0/dist/chartjs-chart-treemap.min.js"></script>
@@ -107,7 +107,7 @@ footer{background:var(--ve);color:rgba(255,255,255,.4);text-align:center;padding
     <div class="ht">
       <span class="hs">Governo do Distrito Federal</span>
       <span class="hti">Custos de <span>Pessoal</span></span>
-      <span class="hs" style="color:rgba(255,255,255,.6)">SIGRH — Folha de Pagamento</span>
+      <span class="hs" style="color:rgba(255,255,255,.6)">Portal da Transparência do DF — Folha de Pagamento</span>
     </div>
   </div>
   <div class="hr">
@@ -310,7 +310,7 @@ footer{background:var(--ve);color:rgba(255,255,255,.4);text-align:center;padding
     <div class="kpi"><div class="kpi-l">Férias</div><div class="kpi-v" id="r-fer">—</div><div class="kpi-s">valor + terço + abono</div></div>
     <div class="kpi"><div class="kpi-l">13º Salário</div><div class="kpi-v" id="r-13">—</div><div class="kpi-s">gratificação natalina</div></div>
     <div class="kpi"><div class="kpi-l">Horas Extras</div><div class="kpi-v" id="r-he">—</div><div class="kpi-s">todas as naturezas</div></div>
-    <div class="kpi"><div class="kpi-l">Verbas Indenizatórias</div><div class="kpi-v" id="r-ind">—</div><div class="kpi-s">natureza eSocial</div></div>
+    <div class="kpi"><div class="kpi-l">Verbas Indenizatórias</div><div class="kpi-v" id="r-ind">—</div><div class="kpi-s">pelo nome e natureza da rubrica</div></div>
     <div class="kpi"><div class="kpi-l">Rubricas Distintas</div><div class="kpi-v" id="r-qtd">—</div><div class="kpi-s">códigos usados no mês</div></div>
   </div>
 
@@ -320,7 +320,7 @@ footer{background:var(--ve);color:rgba(255,255,255,.4);text-align:center;padding
       <div class="kpi"><div class="kpi-l">Valor Total</div><div class="kpi-v" id="rd-val">—</div><div class="kpi-s" id="rd-comp">na competência</div></div>
       <div class="kpi"><div class="kpi-l">Servidores</div><div class="kpi-v" id="rd-serv">—</div><div class="kpi-s">recebendo essa rubrica</div></div>
       <div class="kpi"><div class="kpi-l">Valor Médio</div><div class="kpi-v" id="rd-med">—</div><div class="kpi-s">por servidor</div></div>
-      <div class="kpi"><div class="kpi-l">Natureza eSocial</div><div class="kpi-v" id="rd-nat" style="font-size:1rem">—</div><div class="kpi-s">classificação oficial</div></div>
+      <div class="kpi"><div class="kpi-l">Natureza</div><div class="kpi-v" id="rd-nat" style="font-size:1rem">—</div><div class="kpi-s">conforme o portal</div></div>
     </div>
     <div class="card full">
       <div class="ch"><div><div class="ct">Evolução da Rubrica</div><div class="cs">Ao longo das competências carregadas</div></div><span class="tag">LINHA</span></div>
@@ -345,7 +345,7 @@ footer{background:var(--ve);color:rgba(255,255,255,.4);text-align:center;padding
     <div class="table-wrap">
       <table>
         <thead><tr>
-          <th style="text-align:left">Rubrica</th><th style="text-align:left">Natureza eSocial</th>
+          <th style="text-align:left">Rubrica</th><th style="text-align:left">Natureza</th>
           <th>Servidores</th><th>Valor Total</th><th>Valor Médio</th>
         </tr></thead>
         <tbody id="tb-rub"></tbody>
@@ -355,7 +355,7 @@ footer{background:var(--ve);color:rgba(255,255,255,.4);text-align:center;padding
 </main>
 </div>
 
-<footer>SECRETARIA DE ESTADO DE ECONOMIA — DISTRITO FEDERAL &nbsp;|&nbsp; Custos de Pessoal SIGRH
+<footer>SECRETARIA DE ESTADO DE ECONOMIA — DISTRITO FEDERAL &nbsp;|&nbsp; Custos de Pessoal
   <div style="margin-top:5px;font-size:.6rem;opacity:.75;text-transform:none;letter-spacing:normal">
     Fonte: Portal de Dados Abertos do Distrito Federal &nbsp;—&nbsp;
     <a href="https://dados.df.gov.br/inicio" target="_blank" style="color:inherit;text-decoration:underline">https://dados.df.gov.br/inicio</a>
