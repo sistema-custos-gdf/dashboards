@@ -301,7 +301,15 @@ async function carregarAno(ano) {
   dadosAno = cacheAnos[ano];
   atualizarSelectUG();
   atualizarSelectPT();
+  periodoPadrao();
   aplicarFiltros();
+}
+
+// período padrão: janeiro até o último mês com dados do exercício
+function periodoPadrao() {
+  const ultimoMes = dadosAno.reduce((m,r)=>Math.max(m,r.inmes),1);
+  document.getElementById("sel-mes-ini").value = "1";
+  document.getElementById("sel-mes-fim").value = String(Math.min(ultimoMes,12));
 }
 
 // ── SELECT UG ─────────────────────────────────────────────────
@@ -349,8 +357,7 @@ function aplicarFiltros() {
 }
 
 function limparFiltros() {
-  document.getElementById("sel-mes-ini").value = "1";
-  document.getElementById("sel-mes-fim").value = "12";
+  periodoPadrao();
   document.getElementById("sel-ug").value      = "";
   document.getElementById("sel-pt").value      = "";
   document.getElementById("sel-cat").value     = "";
